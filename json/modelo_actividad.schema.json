@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "English Unit Activity Export v0.1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "level",
+    "unit",
+    "activities",
+    "ready_for_student_release"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "level": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "unit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8
+    },
+    "unit_title": {
+      "type": "string"
+    },
+    "ready_for_student_release": {
+      "const": false
+    },
+    "activities": {
+      "type": "array",
+      "minItems": 30,
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "stage",
+          "source_markdown",
+          "review_status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^N[1-5]U0[1-8]A(0[1-9]|[12][0-9]|30)$"
+          },
+          "stage": {
+            "type": "string"
+          },
+          "source_markdown": {
+            "type": "string"
+          },
+          "review_status": {
+            "const": "pending_pedagogical_review"
+          }
+        }
+      }
+    }
+  }
+}

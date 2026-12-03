@@ -1,0 +1,51 @@
+{
+  "units": 40,
+  "activities": 1200,
+  "levels": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stages": {
+    "Discover": 120,
+    "Vocabulary": 120,
+    "Learn": 80,
+    "Grammar": 200,
+    "Practice": 80,
+    "Listening": 160,
+    "Speaking": 120,
+    "Reading": 120,
+    "Writing": 80,
+    "Challenge": 80,
+    "Refuerzo": 40
+  },
+  "grading_modes": {
+    "manual_structuring_required": 30,
+    "candidate_auto_grade": 273,
+    "review_required": 546,
+    "teacher_review": 351
+  },
+  "issues_by_severity": {
+    "high": 260,
+    "medium": 1240,
+    "low": 1170
+  },
+  "issues_by_type": {
+    "missing_answer": 30,
+    "missing_instruction": 30,
+    "grading_not_ready": 571,
+    "visual_asset_missing": 81,
+    "audio_missing": 160,
+    "speech_review": 120,
+    "special_format": 1,
+    "option_bias_candidate": 117,
+    "unspecified_key": 39,
+    "formulaic_reading": 78,
+    "template_repetition": 1170,
+    "answer_position_bias": 273
+  },
+  "repeated_instructions_15plus": 30,
+  "status": "DRAFT_NOT_PRODUCTION_READY"
+}
